@@ -1,0 +1,18 @@
+# Maven build files
+target/
+
+# Extent HTML reports
+test-output/
+
+# Log files
+*.log
+
+# IDE files
+.idea/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
